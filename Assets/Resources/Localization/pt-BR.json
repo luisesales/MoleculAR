@@ -1,0 +1,241 @@
+{
+  "language": "pt-BR",
+  "entries": [
+    {
+      "key": "menu.highQualityModels",
+      "value": "Usar Modelos de Alta Qualidade"
+    },
+    {
+      "key": "menu.enableTutorials",
+      "value": "Ligar Tutoriais"
+    },
+    {
+      "key": "menu.start",
+      "value": "Iniciar"
+    },
+    {
+      "key": "menu.downloadGuide",
+      "value": "Baixar Cartilha"
+    },
+    {
+      "key": "menu.viewCatalog",
+      "value": "Ver Catálogo"
+    },
+    {
+      "key": "loading.models",
+      "value": "Carregando Modelos..."
+    },
+    {
+      "key": "camera.menu",
+      "value": "Menu"
+    },
+    {
+      "key": "tooltip.cameraHint",
+      "value": "Posicione a Câmera em um Marcador e toque no modelo para ver informações"
+    },
+    {
+      "key": "tutorial.camera.intro.1",
+      "value": "Aqui iniciaremos o tutorial para usar as funções básicas do APP                                 "
+    },
+    {
+      "key": "tutorial.camera.intro.2",
+      "value": "Para visualizar um modelo, posicione a câmera sobre um marcador da Cartilha"
+    },
+    {
+      "key": "tutorial.camera.intro.3",
+      "value": "Após o modelo ficar visível sobre o marcador, toque nele e rotacione para visualizá-lo de diferentes ângulos"
+    },
+    {
+      "key": "tutorial.camera.selected.1",
+      "value": "Nesta parte o app está com o modelo selecionado do marcador que você interagiu"
+    },
+    {
+      "key": "tutorial.camera.selected.2",
+      "value": "Neste botão você pode reiniciar a rotação do modelo para seu formato inicial"
+    },
+    {
+      "key": "tutorial.camera.selected.3",
+      "value": "Neste botão você pode ir para uma visualização separada para ver com mais detalhes o modelo selecionado"
+    },
+    {
+      "key": "tutorial.camera.selected.4",
+      "value": "E por fim aqui você pode fechar esse menu e voltar ao estado inicial da página de câmera"
+    },
+    {
+      "key": "tutorial.next",
+      "value": "Avançar"
+    },
+    {
+      "key": "tutorial.finish",
+      "value": "Concluir"
+    },
+    {
+      "key": "tutorial.back",
+      "value": "Voltar"
+    },
+    {
+      "key": "catalog.filters",
+      "value": "Filtros"
+    },
+    {
+      "key": "catalog.selected",
+      "value": "Selecionados"
+    },
+    {
+      "key": "molecule.structure",
+      "value": "Estrutura da Molécula"
+    },
+    {
+      "key": "catalog.filter.primary",
+      "value": "PRIMÁRIA"
+    },
+    {
+      "key": "catalog.filter.secondary",
+      "value": "SECUNDÁRIA"
+    },
+    {
+      "key": "catalog.filter.tertiary",
+      "value": "TERCIÁRIA"
+    },
+    {
+      "key": "catalog.filter.quaternary",
+      "value": "QUATERNÁRIA"
+    },
+    {
+      "key": "catalog.moleculeType",
+      "value": "Tipo da Molécula"
+    },
+    {
+      "key": "type.aminoacid",
+      "value": "Aminoácido"
+    },
+    {
+      "key": "type.protein",
+      "value": "Proteína"
+    },
+    {
+      "key": "catalog.apply",
+      "value": "Aplicar"
+    },
+    {
+      "key": "catalog.clear",
+      "value": "Limpar"
+    },
+    {
+      "key": "catalog.search",
+      "value": "Buscar"
+    },
+    {
+      "key": "catalog.searchPlaceholder",
+      "value": "Digite aqui..."
+    },
+    {
+      "key": "tutorial.catalog.intro.1",
+      "value": "Aqui Iniciaremos o tutorial para a tela de catálogo         "
+    },
+    {
+      "key": "tutorial.catalog.intro.2",
+      "value": "Á esquerda você pode olhar a lista de modelos no sistema e visualizá-los de forma rápida tocando no seus respectivos cards."
+    },
+    {
+      "key": "tutorial.catalog.intro.3",
+      "value": "Além disso você pode filtrar por meio de categorias no ícone à direita da barra de pesquisa ou pesquisar por nome da molécula"
+    },
+    {
+      "key": "tutorial.catalog.selected.1",
+      "value": "Nesta parte o app o está com um modelo selecionado"
+    },
+    {
+      "key": "tutorial.catalog.selected.2",
+      "value": "Á direita você pode visualizar o modelo e rotacioná-lo tocando o modelo diretamente"
+    },
+    {
+      "key": "tutorial.catalog.selected.3",
+      "value": "você também pode dar zoom no modelo por meio destes botões para vê-lo mais de perto ou mais de longe. Mas pode parecer pequeno para modelos menores"
+    },
+    {
+      "key": "tutorial.catalog.selected.4",
+      "value": "Por fim você também pode ir até a tela de detalhar  modelo por meio deste botão, para ter uma visualização menos limitada e com mais informações"
+    },
+    {
+      "key": "detail.name",
+      "value": "Nome"
+    },
+    {
+      "key": "detail.applications",
+      "value": "Aplicação no Cotidiano"
+    },
+    {
+      "key": "detail.molecularFormula",
+      "value": "Fórmula M."
+    },
+    {
+      "key": "detail.atomicNumber",
+      "value": "Número A."
+    },
+    {
+      "key": "structure.primary",
+      "value": "Primária"
+    },
+    {
+      "key": "structure.secondary",
+      "value": "Secundária"
+    },
+    {
+      "key": "structure.tertiary",
+      "value": "Terciária"
+    },
+    {
+      "key": "structure.quaternary",
+      "value": "Quaternária"
+    },
+    {
+      "key": "detail.aminoacidNoStructure",
+      "value": "Aminoácidos não utilizam esse tipo de estrutura"
+    },
+    {
+      "key": "tutorial.detail.1",
+      "value": "Aqui Iniciaremos o Tutorial para a tela de detalhar modelo                           "
+    },
+    {
+      "key": "tutorial.detail.2",
+      "value": "Você possui as mesmas funções de quando você posiciona a camera sobre um marcador e seleciona o modelo na parte da simulação com a câmera do dispositivo"
+    },
+    {
+      "key": "tutorial.detail.3",
+      "value": "Além disso você possui uma função de dar zoom nos modelos para visualizá-los mais de perto e perceber detalhes que passaram despercebidos"
+    },
+    {
+      "key": "tutorial.detail.4",
+      "value": "Por fim você pode ver mais informações do modelo na prancheta ao clicar nesse botão ao lado, para fechar a prancheta basta clicar no botão novamente"
+    },
+    {
+      "key": "tooltip.detailedHint",
+      "value": "Rotacione o modelo para vê-lo de outros ângulos, aproxime ou afaste para dar zoom e clique no botão à direita para ver informações."
+    },
+    {
+      "key": "tooltip.rotateModel",
+      "value": "Rotacione o modelo para vê-lo de outros ângulos."
+    },
+    {
+      "key": "model.noneSelected",
+      "value": "Nenhum Modelo Selecionado"
+    },
+    {
+      "key": "type.unknown",
+      "value": "Desconhecido"
+    },
+    {
+      "key": "model.placeholder.notInserted",
+      "value": "Não Inserido"
+    },
+    {
+      "key": "model.placeholder.notCounted",
+      "value": "Não Contada"
+    },
+    {
+      "key": "model.placeholder.none",
+      "value": "Nenhuma"
+    }
+  ]
+}

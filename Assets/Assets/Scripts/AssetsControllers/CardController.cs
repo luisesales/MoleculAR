@@ -21,7 +21,7 @@ public class CardController : MonoBehaviour
     public void SetupCard(GameObject model)
     {
         this.model = model.GetComponent<ModelController>().modelData;
-        name.text = this.model.name;         
+        name.text = Localization.ModelText(this.model, "name", this.model.name);
         sourceImage.sprite = this.model.associatedImage;
         
     }

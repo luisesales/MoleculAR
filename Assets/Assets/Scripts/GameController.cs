@@ -21,6 +21,10 @@ public class GameController : MonoBehaviour
     public List<GameObject> prefabsListHighQuality = new List<GameObject>();
     public List<GameObject> prefabsListLowQuality = new List<GameObject>();
 
+    // Only used inside the Editor, so the build always follows the device language
+    [Tooltip("Somente no Editor: 'en' ou 'pt-BR' para testar um idioma. Vazio = idioma do sistema.")]
+    [SerializeField] private string editorForcedLanguage = "";
+
 
     // Changeable Variables
     public GameObject selectedModel { get; private set; }
@@ -66,8 +70,15 @@ public class GameController : MonoBehaviour
             Destroy(gameObject);            
             return;
         }                
-        Instance = this;        
+        Instance = this;
         DontDestroyOnLoad(gameObject);
+
+        // Picks pt-BR or English from the device language before any scene text is shown
+        string forcedLanguage = null;
+#if UNITY_EDITOR
+        forcedLanguage = editorForcedLanguage;
+#endif
+        Localization.Initialize(forcedLanguage);
     }
 
     void Start()
@@ -335,10 +346,13 @@ public class GameController : MonoBehaviour
         if (canvas != null)
         {
             if (selectedModel != null)
-                canvasName.text = selectedModel.GetComponent<ModelController>().modelData.name;
+            {
+                Model modelData = selectedModel.GetComponent<ModelController>().modelData;
+                canvasName.text = Localization.ModelText(modelData, "name", modelData.name);
+            }
             else
             {
-                canvasName.text = "No Model Selected";
+                canvasName.text = Localization.Get("model.noneSelected");
             }
         }
 
@@ -379,7 +393,7 @@ public class GameController : MonoBehaviour
     {
         if (toolTipText != null)
         {
-            toolTipText.text = "Posicione a Câmera em um Marcador e toque no modelo para ver informações.";
+            toolTipText.text = Localization.Get("tooltip.cameraHint");
         }
     }
 
@@ -459,7 +473,7 @@ public class GameController : MonoBehaviour
             UpdateCanvas();
             if(toolTip != null)
             {
-                toolTipText.text = "Rotacione o modelo para vê-lo de outros ângulos.";
+                toolTipText.text = Localization.Get("tooltip.rotateModel");
             }
         }
         if (canvas != null && !canvas.activeSelf)
@@ -484,7 +498,7 @@ public class GameController : MonoBehaviour
         string modelId = modelController.modelData.id;
         if(modelId == selectedModel?.GetComponent<ModelController>().modelData.id) return;
         if(selectedSceneModel != null) Destroy(selectedSceneModel);
-        textCanvas.text = modelController.modelData.extendedName;
+        textCanvas.text = Localization.ModelText(modelController.modelData, "extendedName", modelController.modelData.extendedName);
         selectedModel = prefabs[modelId];
         selectedSceneModel = Instantiate(selectedModel, spawnerPosition);
     }

@@ -39,11 +39,12 @@ public static class staticMethods
 {
     public static string GetElementTypeText(this elementType type)
     {
+        // Texts live in Resources/Localization/<language>.json
         return type switch
         {
-            elementType.proteina => "Proteína",
-            elementType.aminoacido => "Aminoácido",
-            _ => "Desconhecido"
+            elementType.proteina => Localization.Get("type.protein"),
+            elementType.aminoacido => Localization.Get("type.aminoacid"),
+            _ => Localization.Get("type.unknown")
         };
     }
 }

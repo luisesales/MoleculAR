@@ -707,6 +707,19 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+--- !u!114 &707168198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3117078237672083233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: tutorial.camera.selected.3
 --- !u!1 &722497870
 GameObject:
   m_ObjectHideFlags: 0
@@ -1005,6 +1018,19 @@ MonoBehaviour:
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
   mPreview: {fileID: 731645404}
+--- !u!114 &753229317
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3117078237672083231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: tutorial.next
 --- !u!1 &767235357
 GameObject:
   m_ObjectHideFlags: 0
@@ -1671,6 +1697,19 @@ MonoBehaviour:
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
   mPreview: {fileID: 1539863429}
+--- !u!114 &1645749773
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3117078237672083230}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: tutorial.back
 --- !u!1 &1671136079
 GameObject:
   m_ObjectHideFlags: 0
@@ -1743,6 +1782,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1671136079}
   m_CullTransparentMesh: 1
+--- !u!114 &1762736326
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3117078237672083232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: tutorial.camera.selected.4
 --- !u!1 &1777040617
 GameObject:
   m_ObjectHideFlags: 0
@@ -2022,6 +2074,7 @@ GameObject:
   - component: {fileID: 2005538994}
   - component: {fileID: 2005538996}
   - component: {fileID: 2005538995}
+  - component: {fileID: 2005538997}
   m_Layer: 5
   m_Name: Text
   m_TagString: Untagged
@@ -2145,6 +2198,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2005538993}
   m_CullTransparentMesh: 1
+--- !u!114 &2005538997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2005538993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: camera.menu
 --- !u!1 &2077975308
 GameObject:
   m_ObjectHideFlags: 0
@@ -2291,6 +2357,19 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &2085090932
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3117078237672083229}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: tutorial.finish
 --- !u!1001 &650599477726120426
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2511,8 +2590,29 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4517934952656323789, guid: 532b790f42f8dc9409a6f40834f02dbe, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1457806388786473913}
   m_SourcePrefab: {fileID: 100100000, guid: 532b790f42f8dc9409a6f40834f02dbe, type: 3}
+--- !u!1 &1457806388786473912 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4517934952656323789, guid: 532b790f42f8dc9409a6f40834f02dbe, type: 3}
+  m_PrefabInstance: {fileID: 1457806388786473911}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1457806388786473913
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1457806388786473912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: tooltip.cameraHint
 --- !u!1001 &3117078237672083228
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2784,8 +2884,153 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 770640195156832252, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3117078237672083243}
+    - targetCorrespondingSourceObject: {fileID: 5275419936439160026, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3117078237672083242}
+    - targetCorrespondingSourceObject: {fileID: 8754630012360775506, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3117078237672083241}
+    - targetCorrespondingSourceObject: {fileID: 2157178058192488999, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3117078237672083240}
+    - targetCorrespondingSourceObject: {fileID: 1895092923224471811, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3117078237672083239}
+    - targetCorrespondingSourceObject: {fileID: 4533292166319422682, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 707168198}
+    - targetCorrespondingSourceObject: {fileID: 2148871109161417811, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1762736326}
+    - targetCorrespondingSourceObject: {fileID: 7541703222730461139, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 753229317}
+    - targetCorrespondingSourceObject: {fileID: 4510578831239234173, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2085090932}
+    - targetCorrespondingSourceObject: {fileID: 6941792616358260318, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1645749773}
   m_SourcePrefab: {fileID: 100100000, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+--- !u!1 &3117078237672083229 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4510578831239234173, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+  m_PrefabInstance: {fileID: 3117078237672083228}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3117078237672083230 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6941792616358260318, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+  m_PrefabInstance: {fileID: 3117078237672083228}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3117078237672083231 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7541703222730461139, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+  m_PrefabInstance: {fileID: 3117078237672083228}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3117078237672083232 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2148871109161417811, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+  m_PrefabInstance: {fileID: 3117078237672083228}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3117078237672083233 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4533292166319422682, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+  m_PrefabInstance: {fileID: 3117078237672083228}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3117078237672083234 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1895092923224471811, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+  m_PrefabInstance: {fileID: 3117078237672083228}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3117078237672083235 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2157178058192488999, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+  m_PrefabInstance: {fileID: 3117078237672083228}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3117078237672083236 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8754630012360775506, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+  m_PrefabInstance: {fileID: 3117078237672083228}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3117078237672083237 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5275419936439160026, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+  m_PrefabInstance: {fileID: 3117078237672083228}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &3117078237672083238 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 770640195156832252, guid: c0cc65b37a727cf40b42ec6493e0969d, type: 3}
+  m_PrefabInstance: {fileID: 3117078237672083228}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3117078237672083239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3117078237672083234}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: tutorial.camera.selected.2
+--- !u!114 &3117078237672083240
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3117078237672083235}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: tutorial.camera.selected.1
+--- !u!114 &3117078237672083241
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3117078237672083236}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: tutorial.camera.intro.3
+--- !u!114 &3117078237672083242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3117078237672083237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: tutorial.camera.intro.2
+--- !u!114 &3117078237672083243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3117078237672083238}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: tutorial.camera.intro.1
 --- !u!4 &4747610565217439194 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4736942896527467233, guid: 62eeaeac3ab185643856b4b5faa74f9f, type: 3}

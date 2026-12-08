@@ -1,0 +1,241 @@
+{
+  "language": "en",
+  "entries": [
+    {
+      "key": "menu.highQualityModels",
+      "value": "Use High Quality Models"
+    },
+    {
+      "key": "menu.enableTutorials",
+      "value": "Show Tutorials"
+    },
+    {
+      "key": "menu.start",
+      "value": "Start"
+    },
+    {
+      "key": "menu.downloadGuide",
+      "value": "Download Guide"
+    },
+    {
+      "key": "menu.viewCatalog",
+      "value": "View Catalog"
+    },
+    {
+      "key": "loading.models",
+      "value": "Loading Models..."
+    },
+    {
+      "key": "camera.menu",
+      "value": "Menu"
+    },
+    {
+      "key": "tooltip.cameraHint",
+      "value": "Point the camera at a marker and tap the model to see information"
+    },
+    {
+      "key": "tutorial.camera.intro.1",
+      "value": "Let's start the tutorial on the basic functions of the APP                                 "
+    },
+    {
+      "key": "tutorial.camera.intro.2",
+      "value": "To view a model, point the camera at a marker in the Guide"
+    },
+    {
+      "key": "tutorial.camera.intro.3",
+      "value": "Once the model is visible over the marker, tap it and rotate it to view it from different angles"
+    },
+    {
+      "key": "tutorial.camera.selected.1",
+      "value": "In this part, the app has selected the model from the marker you interacted with"
+    },
+    {
+      "key": "tutorial.camera.selected.2",
+      "value": "This button resets the model's rotation to its initial position"
+    },
+    {
+      "key": "tutorial.camera.selected.3",
+      "value": "This button opens a separate view so you can see the selected model in more detail"
+    },
+    {
+      "key": "tutorial.camera.selected.4",
+      "value": "Finally, here you can close this menu and return to the initial state of the camera screen"
+    },
+    {
+      "key": "tutorial.next",
+      "value": "Next"
+    },
+    {
+      "key": "tutorial.finish",
+      "value": "Finish"
+    },
+    {
+      "key": "tutorial.back",
+      "value": "Back"
+    },
+    {
+      "key": "catalog.filters",
+      "value": "Filters"
+    },
+    {
+      "key": "catalog.selected",
+      "value": "Selected"
+    },
+    {
+      "key": "molecule.structure",
+      "value": "Molecular Structure"
+    },
+    {
+      "key": "catalog.filter.primary",
+      "value": "PRIMARY"
+    },
+    {
+      "key": "catalog.filter.secondary",
+      "value": "SECONDARY"
+    },
+    {
+      "key": "catalog.filter.tertiary",
+      "value": "TERTIARY"
+    },
+    {
+      "key": "catalog.filter.quaternary",
+      "value": "QUATERNARY"
+    },
+    {
+      "key": "catalog.moleculeType",
+      "value": "Molecule Type"
+    },
+    {
+      "key": "type.aminoacid",
+      "value": "Amino Acid"
+    },
+    {
+      "key": "type.protein",
+      "value": "Protein"
+    },
+    {
+      "key": "catalog.apply",
+      "value": "Apply"
+    },
+    {
+      "key": "catalog.clear",
+      "value": "Clear"
+    },
+    {
+      "key": "catalog.search",
+      "value": "Search"
+    },
+    {
+      "key": "catalog.searchPlaceholder",
+      "value": "Enter text..."
+    },
+    {
+      "key": "tutorial.catalog.intro.1",
+      "value": "Let's start the tutorial for the catalog screen         "
+    },
+    {
+      "key": "tutorial.catalog.intro.2",
+      "value": "On the left you can browse the list of models in the system and preview them quickly by tapping their cards."
+    },
+    {
+      "key": "tutorial.catalog.intro.3",
+      "value": "You can also filter by category using the icon to the right of the search bar, or search by molecule name"
+    },
+    {
+      "key": "tutorial.catalog.selected.1",
+      "value": "In this part, the app has a model selected"
+    },
+    {
+      "key": "tutorial.catalog.selected.2",
+      "value": "On the right you can view the model and rotate it by touching the model directly"
+    },
+    {
+      "key": "tutorial.catalog.selected.3",
+      "value": "You can also zoom the model in or out with these buttons to see it closer or farther away. It may look small for smaller models"
+    },
+    {
+      "key": "tutorial.catalog.selected.4",
+      "value": "Finally, you can also open the model details screen with this button, for a less limited view with more information"
+    },
+    {
+      "key": "detail.name",
+      "value": "Name"
+    },
+    {
+      "key": "detail.applications",
+      "value": "Everyday Uses"
+    },
+    {
+      "key": "detail.molecularFormula",
+      "value": "Mol. Formula"
+    },
+    {
+      "key": "detail.atomicNumber",
+      "value": "Atomic No."
+    },
+    {
+      "key": "structure.primary",
+      "value": "Primary"
+    },
+    {
+      "key": "structure.secondary",
+      "value": "Secondary"
+    },
+    {
+      "key": "structure.tertiary",
+      "value": "Tertiary"
+    },
+    {
+      "key": "structure.quaternary",
+      "value": "Quaternary"
+    },
+    {
+      "key": "detail.aminoacidNoStructure",
+      "value": "Amino acids do not use this type of structure"
+    },
+    {
+      "key": "tutorial.detail.1",
+      "value": "Let's start the tutorial for the model details screen                           "
+    },
+    {
+      "key": "tutorial.detail.2",
+      "value": "You have the same functions as when you point the camera at a marker and select the model in the device camera simulation"
+    },
+    {
+      "key": "tutorial.detail.3",
+      "value": "You can also zoom in on the models to see them up close and notice details that might have gone unnoticed"
+    },
+    {
+      "key": "tutorial.detail.4",
+      "value": "Finally, you can see more information about the model on the clipboard by tapping the button beside it. To close the clipboard, just tap the button again"
+    },
+    {
+      "key": "tooltip.detailedHint",
+      "value": "Rotate the model to view it from other angles, pinch to zoom in or out and tap the button on the right to see information."
+    },
+    {
+      "key": "tooltip.rotateModel",
+      "value": "Rotate the model to view it from other angles."
+    },
+    {
+      "key": "model.noneSelected",
+      "value": "No Model Selected"
+    },
+    {
+      "key": "type.unknown",
+      "value": "Unknown"
+    },
+    {
+      "key": "model.placeholder.notInserted",
+      "value": "Not provided"
+    },
+    {
+      "key": "model.placeholder.notCounted",
+      "value": "Not counted"
+    },
+    {
+      "key": "model.placeholder.none",
+      "value": "None"
+    }
+  ]
+}

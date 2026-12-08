@@ -552,8 +552,29 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3491722076477101422, guid: b2d85559061cc4247b359e618f6776a0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 282707988}
   m_SourcePrefab: {fileID: 100100000, guid: b2d85559061cc4247b359e618f6776a0, type: 3}
+--- !u!1 &282707987 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3491722076477101422, guid: b2d85559061cc4247b359e618f6776a0, type: 3}
+  m_PrefabInstance: {fileID: 282707986}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &282707988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 282707987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: loading.models
 --- !u!1 &315577347
 GameObject:
   m_ObjectHideFlags: 0
@@ -630,6 +651,7 @@ GameObject:
   - component: {fileID: 380244008}
   - component: {fileID: 380244010}
   - component: {fileID: 380244009}
+  - component: {fileID: 380244011}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -679,7 +701,7 @@ MonoBehaviour:
   m_text: Usar Modelos de Alta Qualidade
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ef365cdb939e2404d9d7affc6103fa88, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 4663886663693368258, guid: ef365cdb939e2404d9d7affc6103fa88, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -753,6 +775,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 380244007}
   m_CullTransparentMesh: 1
+--- !u!114 &380244011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 380244007}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: menu.highQualityModels
 --- !u!1 &563851643
 GameObject:
   m_ObjectHideFlags: 0
@@ -845,6 +880,7 @@ MonoBehaviour:
   - {fileID: 3437378425109860922, guid: 297c1a175e5363943b4b38348856eaeb, type: 3}
   - {fileID: 1137886720982961029, guid: 62eeaeac3ab185643856b4b5faa74f9f, type: 3}
   - {fileID: 8296749786933976651, guid: 9518668537a3b494384f2aebc4dfbe1e, type: 3}
+  editorForcedLanguage: 
 --- !u!4 &639558249
 Transform:
   m_ObjectHideFlags: 0
@@ -1112,6 +1148,7 @@ GameObject:
   - component: {fileID: 1417776869}
   - component: {fileID: 1417776871}
   - component: {fileID: 1417776870}
+  - component: {fileID: 1417776872}
   m_Layer: 5
   m_Name: Text
   m_TagString: Untagged
@@ -1235,6 +1272,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1417776868}
   m_CullTransparentMesh: 1
+--- !u!114 &1417776872
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1417776868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: menu.downloadGuide
 --- !u!1 &1444025085
 GameObject:
   m_ObjectHideFlags: 0
@@ -1693,6 +1743,7 @@ GameObject:
   - component: {fileID: 1626744599}
   - component: {fileID: 1626744601}
   - component: {fileID: 1626744600}
+  - component: {fileID: 1626744602}
   m_Layer: 5
   m_Name: Text
   m_TagString: Untagged
@@ -1816,6 +1867,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1626744598}
   m_CullTransparentMesh: 1
+--- !u!114 &1626744602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1626744598}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: menu.start
 --- !u!1 &1671309840
 GameObject:
   m_ObjectHideFlags: 0
@@ -1827,6 +1891,7 @@ GameObject:
   - component: {fileID: 1671309841}
   - component: {fileID: 1671309843}
   - component: {fileID: 1671309842}
+  - component: {fileID: 1671309844}
   m_Layer: 5
   m_Name: Text
   m_TagString: Untagged
@@ -1950,6 +2015,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1671309840}
   m_CullTransparentMesh: 1
+--- !u!114 &1671309844
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1671309840}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: menu.viewCatalog
 --- !u!1 &1707708386
 GameObject:
   m_ObjectHideFlags: 0
@@ -2311,6 +2389,7 @@ GameObject:
   - component: {fileID: 6313844823842436669}
   - component: {fileID: 1003532630415654863}
   - component: {fileID: 1532988607185363950}
+  - component: {fileID: 6313844823842436670}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2580,6 +2659,19 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 40, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &6313844823842436670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1433496330957423038}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d3685cc65f8c948a73007d1af8ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  key: menu.enableTutorials
 --- !u!1 &6378634597688956092
 GameObject:
   m_ObjectHideFlags: 0

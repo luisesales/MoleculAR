@@ -52,11 +52,12 @@ public class DetailedViewController : MonoBehaviour
         startingPosition = mainCamera.transform.position;
         maxZoomIn = modelController.modelData.maxZoomIn;
         maxZoomOut = modelController.modelData.maxZoomOut;                
-        modelInfoReferences.name.text = modelController.modelData.name;
-        modelInfoReferences.elementType.text = modelController.modelData.structuralLevel.GetElementType();
-        modelInfoReferences.atomicNumber.text = modelController.modelData.atomicNumber;
-        modelInfoReferences.molecularFormula.text = modelController.modelData.molecularFormula;
-        modelInfoReferences.applications.text = modelController.modelData.applications;
+        Model data = modelController.modelData;
+        modelInfoReferences.name.text = Localization.ModelText(data, "name", data.name);
+        modelInfoReferences.elementType.text = data.structuralLevel.GetElementType();
+        modelInfoReferences.atomicNumber.text = Localization.ModelText(data, "atomicNumber", data.atomicNumber);
+        modelInfoReferences.molecularFormula.text = Localization.ModelText(data, "molecularFormula", data.molecularFormula);
+        modelInfoReferences.applications.text = Localization.ModelText(data, "applications", data.applications);
         if(modelController.modelData.structuralLevel.type == elementType.proteina)
         {
             Debug.Log("Eu sou uma proteína");
