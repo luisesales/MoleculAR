@@ -138,7 +138,9 @@ public class CatalogController : MonoBehaviour
                     child.gameObject.SetActive(false);
                     continue; 
                 }
-                if (card.model.scientificalName.Contains(lowerText)){
+                // Matches the Portuguese scientific name or the (translated) name shown on the card
+                string shownName = Localization.ModelText(card.model, "name", card.model.name);
+                if (card.model.scientificalName.Contains(lowerText) || shownName.ToLower().Contains(lowerText)){
                     child.gameObject.SetActive(true);
                     continue;
                 }

@@ -122,12 +122,8 @@
       "value": "Limpar"
     },
     {
-      "key": "catalog.search",
-      "value": "Buscar"
-    },
-    {
       "key": "catalog.searchPlaceholder",
-      "value": "Digite aqui..."
+      "value": "Buscar"
     },
     {
       "key": "tutorial.catalog.intro.1",

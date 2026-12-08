@@ -122,12 +122,8 @@
       "value": "Clear"
     },
     {
-      "key": "catalog.search",
-      "value": "Search"
-    },
-    {
       "key": "catalog.searchPlaceholder",
-      "value": "Enter text..."
+      "value": "Search"
     },
     {
       "key": "tutorial.catalog.intro.1",
@@ -236,6 +232,54 @@
     {
       "key": "model.placeholder.none",
       "value": "None"
+    },
+    {
+      "key": "model.GlucagonSecundário.extendedName",
+      "value": "Glucagon (Secondary)"
+    },
+    {
+      "key": "model.GlucagonSecundário.applications",
+      "value": "Used as a medicine (injection or spray), it is vital for treating severe hypoglycemia. It is essential for people with diabetes, reversing glucose drops so severe that they cause fainting or mental confusion, when eating sugar is impossible."
+    },
+    {
+      "key": "model.L-Ser.applications",
+      "value": "It acts on brain health by helping memory and focus, improving immunity, producing cellular energy and synthesizing proteins. It can be obtained from meat, eggs and dairy products."
+    },
+    {
+      "key": "model.TripsinaPrimaria.name",
+      "value": "Trypsin"
+    },
+    {
+      "key": "model.TripsinaPrimaria.extendedName",
+      "value": "Trypsin (Primary)"
+    },
+    {
+      "key": "model.TripsinaPrimaria.applications",
+      "value": "It breaks down proteins in the intestines. Although it is not something you handle directly at home, it is present in biological processes vital to the body and in important laboratory, industrial and pharmaceutical applications."
+    },
+    {
+      "key": "model.TripsinaTerciária.name",
+      "value": "Trypsin"
+    },
+    {
+      "key": "model.TripsinaTerciária.extendedName",
+      "value": "Trypsin (Tertiary)"
+    },
+    {
+      "key": "model.TripsinaTerciária.applications",
+      "value": "It breaks down proteins in the intestines. Although it is not something you handle directly at home, it is present in biological processes vital to the body and in important laboratory, industrial and pharmaceutical applications."
+    },
+    {
+      "key": "model.TripsinaTerciáriaQuaternária.name",
+      "value": "Trypsin"
+    },
+    {
+      "key": "model.TripsinaTerciáriaQuaternária.extendedName",
+      "value": "Trypsin (Tertiary)"
+    },
+    {
+      "key": "model.TripsinaTerciáriaQuaternária.applications",
+      "value": "It breaks down proteins in the intestines. Although it is not something you handle directly at home, it is present in biological processes vital to the body and in important laboratory, industrial and pharmaceutical applications."
     }
   ]
 }
